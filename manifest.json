@@ -1,0 +1,19 @@
+{
+  "name": "Unicorn Cloud Rider",
+  "short_name": "Cloud Rider",
+  "description": "Design a unicorn and fly through the clouds.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "orientation": "portrait",
+  "background_color": "#8fd8ff",
+  "theme_color": "#8fd8ff",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
